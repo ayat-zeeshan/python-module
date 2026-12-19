@@ -1,7 +1,7 @@
 print("Swimming Pool entry checker")
 
-age = int(input("How old are you? "))
-adult = input("Is an adult with you? Yes or No: ")
+age = int(input("How old are you? ")).lower()
+adult = input("Is an adult with you? Yes or No: ").lower()
 
 if age < 12:
     older = "Needed"
